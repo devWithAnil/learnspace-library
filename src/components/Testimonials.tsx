@@ -18,7 +18,7 @@ const testimonials = [
   {
     name: "Amit Kumar",
     role: "Banking Exam Preparation",
-    text: "Affordable pricing and excellent facilities. The monthly plan at ₹800 is a great deal. I cleared my IBPS exam while studying here!",
+    text: "Affordable pricing and excellent facilities. The monthly plan at ₹500 is a great deal. I cleared my IBPS exam while studying here!",
     rating: 5,
   },
   {
